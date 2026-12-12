@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+.DS_Store
+*.log
+
+# Original photos (show minors) — never commit; only optimized public/images are published
+assets-src/
